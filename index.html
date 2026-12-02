@@ -105,11 +105,8 @@
   .nav nav { display: none; gap: 22px; margin-left: auto; }
   .nav nav a { color: var(--lavender-text); text-decoration: none; font-size: .9rem; white-space: nowrap; }
   .nav nav a:hover { color: var(--pearl); }
-  .nav .btn { flex: none; padding: 9px 16px; font-size: .78rem; white-space: nowrap; }
-  /* Ссылки разделов — только там, где они помещаются вместе с названием и
-     кнопкой; на телефоне от названия остаётся логотип. */
+  /* Ссылки разделов — только там, где они помещаются вместе с названием. */
   @media (min-width: 1100px) { .nav nav { display: flex; } .brand { margin-right: 0; } }
-  @media (max-width: 559px) { .brand span { display: none; } .nav .wrap { gap: 14px; } }
 
   /* Кнопки */
   .btn {
@@ -125,8 +122,6 @@
   .btn-ghost:hover { border-color: var(--lavender); color: var(--pearl); }
   .btn small { display: block; font-size: .62rem; letter-spacing: .14em; text-transform: uppercase; opacity: .75; font-weight: 400; }
   .btn .label { line-height: 1.25; text-align: left; }
-  /* В шапке на узком экране остаётся одна кнопка. */
-  @media (max-width: 679px) { .nav .btn.store-ios { display: none; } }
 
   /* Первый экран */
   .hero { padding: 56px 0 24px; overflow-x: clip; }
@@ -309,8 +304,6 @@
       <a href="#pricing">Цены</a>
       <a href="#faq">Вопросы</a>
     </nav>
-    <a class="btn btn-ghost store-ios" href="https://apps.apple.com/app/id6830115139?l=ru" rel="noopener"><span>App Store</span></a>
-    <a class="btn btn-gold" href="https://play.google.com/store/apps/details?id=com.metaphoricalcards.app" rel="noopener"><span>Google Play</span></a>
   </div>
 </header>
 
